@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Futura:wght@400;700&family=Agrandir:wght@400;700&display=swap');
+
+.seguridad-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #e0f7fa; /* azul pastel suave */
+  font-family: 'Agrandir', 'Futura', sans-serif;
+  color: #1f2937;
+}
+
+.seguridad-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.seguridad-description {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  max-width: 700px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.seguridad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+@media (max-width: 1024px) {
+  .seguridad-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .seguridad-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tutorial-card {
+  background-color: #ffffffdd;
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tutorial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+.tutorial-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.tutorial-description {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.tutorial-link {
+  font-weight: 700;
+  color: #0284c7; /* azul oscuro */
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: #81d4fa; /* azul claro */
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.tutorial-link:hover {
+  background-color: #4fc3f7;
+  text-decoration: none;
+}

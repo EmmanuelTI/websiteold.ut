@@ -1,0 +1,97 @@
+/* Tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Futura:wght@400;700&family=Agrandir:wght@400;700&display=swap');
+
+.whatsapp-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #e0f2fe; /* azul suave */
+  font-family: 'Agrandir', 'Futura', sans-serif;
+  color: #1f2937; /* gris oscuro */
+}
+
+.whatsapp-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.whatsapp-description {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  max-width: 700px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.whatsapp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+@media (max-width: 1024px) {
+  .whatsapp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .whatsapp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tarjetas */
+.tutorial-card {
+  background-color: #ffffffdd; /* blanco semitransparente */
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tutorial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+/* Texto de la tarjeta */
+.tutorial-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.tutorial-description {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* Enlace */
+.tutorial-link {
+  font-weight: 700;
+  color: #0ea5e9; /* azul llamativo */
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: #dbeafe; /* azul claro */
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.tutorial-link:hover {
+  background-color: #bae6fd;
+  text-decoration: none;
+}
